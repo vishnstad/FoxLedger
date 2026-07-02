@@ -1,0 +1,50 @@
+{
+  "name": "extractor",
+  "description": "Extracts structured invoice data from raw text. Rejects non-invoices. Never fabricates missing fields.",
+  "instruction": { "$file": "instruction.md" },
+  "toolsets": ["POD"],
+  "visibility": "POD",
+  "output_schema": {
+    "type": "object",
+    "properties": {
+      "is_invoice": { "type": "boolean" },
+      "invoice_id": { "type": "string" },
+      "vendor_id": { "type": "string" },
+      "vendor_is_new": { "type": "boolean" },
+      "invoice_number": { "type": "string" },
+      "amount": { "type": "number" },
+      "currency": { "type": "string" },
+      "extraction_confidence": { "type": "number" },
+      "null_fields": { "type": "array", "items": { "type": "string" } },
+      "rejection_reason": { "type": "string" }
+    },
+    "required": ["is_invoice"]
+  },
+  "permissions": { "grants": [
+    {
+      "resource_type": "datastore_table",
+      "resource_name": "invoices",
+      "permission_ids": [
+        "datastore.table.read",
+        "datastore.record.read",
+        "datastore.record.write"
+      ]
+    },
+    {
+      "resource_type": "datastore_table",
+      "resource_name": "vendors",
+      "permission_ids": [
+        "datastore.table.read",
+        "datastore.record.read",
+        "datastore.record.write"
+      ]
+    },
+    {
+      "resource_type": "folder",
+      "resource_name": "/inbox",
+      "permission_ids": [
+        "folder.read"
+      ]
+    }
+  ] }
+}

@@ -1,0 +1,16 @@
+INVOICE
+
+Vendor: Meridian Office Supplies
+Invoice Number: INV-2003
+Invoice Date: 2026-06-30
+Due Date: 2026-07-14
+Payment Details: XXXX-4471
+
+Line Items:
+- Ergonomic office chairs - Qty 4 - Unit Price 150 - Line Total 600
+- Standing desk converters - Qty 2 - Unit Price 100 - Line Total 200
+
+Total Amount: 800
+Currency: USD
+
+Please process for payment.

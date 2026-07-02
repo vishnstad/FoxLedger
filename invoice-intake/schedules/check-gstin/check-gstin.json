@@ -1,0 +1,11 @@
+{
+  "name": "check-gstin",
+  "schedule_type": "DATASTORE",
+  "config": {
+    "table_name": "invoices",
+    "operations": ["UPDATE"]
+  },
+  "agent_name": "compliance_checker",
+  "filter_instruction": "Only trigger if the invoice has a non-null 'gstin' value, AND its 'status' is either 'auto_filed' or 'needs_approval' (meaning the initial validator agent has finished running). Ignore if status is 'pending_extraction'.",
+  "is_active": true
+}

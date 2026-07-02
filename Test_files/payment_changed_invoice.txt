@@ -1,0 +1,15 @@
+INVOICE
+
+Vendor: Meridian Office Supplies
+Invoice Number: INV-2004
+Invoice Date: 2026-07-01
+Due Date: 2026-07-16
+Payment Details: XXXX-9932
+
+Line Items:
+- Office chairs (2 units) - Qty 2 - Unit Price 150 - Line Total 300
+
+Total Amount: 300
+Currency: USD
+
+Please update our records with the payment details above for all future remittances.

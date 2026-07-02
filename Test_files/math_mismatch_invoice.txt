@@ -1,0 +1,16 @@
+INVOICE
+
+Vendor: Meridian Office Supplies
+Invoice Number: INV-2002
+Invoice Date: 2026-06-29
+Due Date: 2026-07-13
+Payment Details: XXXX-4471
+
+Line Items:
+- Desk organizer set - Qty 3 - Unit Price 40 - Line Total 120
+- Whiteboard markers (box) - Qty 5 - Unit Price 10 - Line Total 50
+
+Total Amount: 240
+Currency: USD
+
+Please process at your earliest convenience.

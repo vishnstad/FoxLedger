@@ -1,0 +1,16 @@
+INVOICE
+
+Vendor: Meridian Office Supplies
+Invoice Number: INV-2005
+Invoice Date: 2026-07-01
+Due Date: 2026-07-16
+GSTIN: 00XXXXX0000X0ZZ
+Payment Details: XXXX-4471
+
+Line Items:
+- Filing cabinets - Qty 1 - Unit Price 180 - Line Total 180
+
+Total Amount: 180
+Currency: USD
+
+Please process for payment.

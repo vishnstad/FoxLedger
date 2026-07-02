@@ -1,0 +1,15 @@
+INVOICE
+
+Vendor: Skyline Print Co
+Invoice Number: INV-3001
+Invoice Date: 2026-06-27
+Due Date: 2026-07-15
+Payment Details: XXXX-1120
+
+Line Items:
+- Business cards (500 units) - Qty 1 - Unit Price 200 - Line Total 200
+
+Total Amount: 200
+Currency: USD
+
+Please remit payment by the due date.

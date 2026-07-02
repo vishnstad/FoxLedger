@@ -1,0 +1,7 @@
+{
+  "name": "daily-reminder",
+  "schedule_type": "TIME",
+  "config": { "cron": "0 9 * * *" },
+  "agent_name": "reminder",
+  "is_active": true
+}

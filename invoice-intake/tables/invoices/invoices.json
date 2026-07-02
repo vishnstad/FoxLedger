@@ -1,0 +1,26 @@
+{
+  "name": "invoices",
+  "primary_key_column": "id",
+  "enable_rls": false,
+  "visibility": "POD",
+  "columns": [
+    { "name": "vendor_id", "type": "TEXT" },
+    { "name": "invoice_number", "type": "TEXT" },
+    { "name": "invoice_date", "type": "DATE" },
+    { "name": "due_date", "type": "DATE" },
+    { "name": "amount", "type": "FLOAT" },
+    { "name": "currency", "type": "TEXT" },
+    { "name": "line_items", "type": "JSON" },
+    { "name": "extraction_confidence", "type": "FLOAT" },
+    { "name": "status", "type": "ENUM", "default": "pending_extraction", "options": ["pending_extraction", "auto_filed", "needs_approval", "approved", "rejected"] },
+    { "name": "flags", "type": "JSON" },
+    { "name": "received_channel", "type": "TEXT" },
+    { "name": "received_at", "type": "DATETIME" },
+    { "name": "decided_by", "type": "TEXT" },
+    { "name": "decided_at", "type": "DATETIME" },
+    { "name": "payment_details", "type": "TEXT" },
+    { "name": "gstin", "type": "TEXT" },
+    { "name": "reminder_note", "type": "TEXT" }
+  ],
+  "config": {}
+}

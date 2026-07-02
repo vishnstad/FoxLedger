@@ -1,0 +1,16 @@
+INVOICE
+
+Vendor: Meridian Office Supplies
+Invoice Number: INV-2001
+Invoice Date: 2026-06-25
+Due Date: 2026-07-10
+Payment Details: XXXX-4471
+
+Line Items:
+- Printer paper (10 reams) - Qty 10 - Unit Price 25 - Line Total 250
+- Ink cartridges - Qty 2 - Unit Price 25 - Line Total 50
+
+Total Amount: 300
+Currency: USD
+
+Thank you for your business.

@@ -1,0 +1,11 @@
+{
+  "name": "settings",
+  "primary_key_column": "id",
+  "enable_rls": false,
+  "visibility": "POD",
+  "columns": [
+    { "name": "approval_threshold_amount", "type": "FLOAT" },
+    { "name": "currency_default", "type": "TEXT" }
+  ],
+  "config": {}
+}

@@ -1,0 +1,17 @@
+{
+  "name": "vendors",
+  "primary_key_column": "id",
+  "enable_rls": false,
+  "visibility": "POD",
+  "columns": [
+    { "name": "name", "type": "TEXT", "required": true },
+    { "name": "email", "type": "TEXT" },
+    { "name": "first_seen_date", "type": "DATE" },
+    { "name": "total_invoices_received", "type": "FLOAT", "default": 0 },
+    { "name": "status", "type": "ENUM", "default": "active", "options": ["active", "flagged", "blocked"] },
+    { "name": "payment_details", "type": "TEXT" },
+    { "name": "gstin", "type": "TEXT" },
+    { "name": "gstin_status", "type": "ENUM", "default": "unverified", "options": ["unverified", "valid", "invalid", "not_found"] }
+  ],
+  "config": {}
+}

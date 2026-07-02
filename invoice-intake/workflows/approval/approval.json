@@ -1,0 +1,98 @@
+{
+  "name": "approval",
+  "description": "Approve or reject invoices",
+  "start": {
+    "type": "DATASTORE_EVENT",
+    "config": {
+      "table_name": "invoices",
+      "operations": ["INSERT", "UPDATE"]
+    }
+  },
+  "nodes": [
+    {
+      "id": "check_status",
+      "type": "DECISION",
+      "label": "Is needs_approval?",
+      "config": {
+        "rules": [
+          {
+            "condition": "start.payload.status == 'needs_approval'",
+            "next_node_id": "manager_review"
+          }
+        ]
+      }
+    },
+    {
+      "id": "manager_review",
+      "type": "FORM",
+      "label": "Manager Review",
+      "config": {
+        "input_schema": {
+          "type": "object",
+          "properties": {
+            "vendor": { "type": "string", "default": { "type": "expression", "value": "start.payload.vendor_id", "optional": true } },
+            "amount": { "type": "number", "default": { "type": "expression", "value": "start.payload.amount", "optional": true } },
+            "flags": { "type": "array", "items": { "type": "string" }, "default": { "type": "expression", "value": "start.payload.flags", "optional": true } },
+            "decision": { "type": "string", "enum": ["approve", "reject"] }
+          },
+          "required": ["decision"]
+        },
+        "ui_schema": {
+          "vendor": { "ui:readonly": true },
+          "amount": { "ui:readonly": true },
+          "flags": { "ui:readonly": true },
+          "ui:order": ["vendor", "amount", "flags", "decision"]
+        }
+      }
+    },
+    {
+      "id": "route_decision",
+      "type": "DECISION",
+      "label": "Approve or Reject?",
+      "config": {
+        "rules": [
+          {
+            "condition": "manager_review.decision == 'approve'",
+            "next_node_id": "set_approved"
+          }
+        ]
+      }
+    },
+    {
+      "id": "set_approved",
+      "type": "FUNCTION",
+      "label": "Set Approved",
+      "config": {
+        "function_name": "set_invoice_status",
+        "input_mapping": {
+          "invoice_id": { "type": "expression", "value": "start.metadata.record_id" },
+          "status": { "type": "literal", "value": "approved" }
+        }
+      }
+    },
+    {
+      "id": "set_rejected",
+      "type": "FUNCTION",
+      "label": "Set Rejected",
+      "config": {
+        "function_name": "set_invoice_status",
+        "input_mapping": {
+          "invoice_id": { "type": "expression", "value": "start.metadata.record_id" },
+          "status": { "type": "literal", "value": "rejected" }
+        }
+      }
+    },
+    {
+      "id": "end",
+      "type": "END",
+      "label": "Done"
+    }
+  ],
+  "edges": [
+    { "id": "e1", "source": "check_status", "target": "end" },
+    { "id": "e2", "source": "manager_review", "target": "route_decision" },
+    { "id": "e3", "source": "route_decision", "target": "set_rejected" },
+    { "id": "e4", "source": "set_approved", "target": "end" },
+    { "id": "e5", "source": "set_rejected", "target": "end" }
+  ]
+}

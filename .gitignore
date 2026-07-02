@@ -1,0 +1,15 @@
+# Lemma-generated files / local secrets — never commit these
+.lemma/
+*.log
+
+# Node / Vite build artifacts
+node_modules/
+dist/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# API Keys — keep out of git!
+*.env
+.env*
