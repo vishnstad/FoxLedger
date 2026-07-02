@@ -1,16 +1,15 @@
 INVOICE
 
-Vendor: Meridian Office Supplies
-Invoice Number: INV-2003
-Invoice Date: 2026-06-30
-Due Date: 2026-07-14
-Payment Details: XXXX-4471
+Vendor: Reliance Retail
+Invoice Number: INV-8003
+Invoice Date: 2026-07-02
+Due Date: 2026-07-16
+Payment Details: ACCT-4422
 
 Line Items:
-- Ergonomic office chairs - Qty 4 - Unit Price 150 - Line Total 600
-- Standing desk converters - Qty 2 - Unit Price 100 - Line Total 200
+- Bulk Server Hardware - Qty 2 - Unit Price 4250 - Line Total 8500
 
-Total Amount: 800
+Total Amount: 8500
 Currency: USD
 
 Please process for payment.

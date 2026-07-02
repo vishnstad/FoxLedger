@@ -42,6 +42,6 @@ Check the invoice's `extraction_confidence`.
 2. Execute all 6 checks and append flags if they trigger.
 3. Determine the final `status`:
    - If **any** flags were added (including the High Risk one), set `status` to `"needs_approval"`.
-   - If **no** flags were added, set `status` to `"auto_filed"`.
+   - If **no** flags were added, set `status` to `"approved"`.
 4. Update the invoice record with the new `flags` (as a JSON array of strings) and the resolved `status`.
 5. Respond with a summary of the validation checks performed and any flags that were raised.

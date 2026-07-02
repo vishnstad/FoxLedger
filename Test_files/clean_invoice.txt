@@ -1,16 +1,15 @@
 INVOICE
 
-Vendor: Meridian Office Supplies
-Invoice Number: INV-2001
-Invoice Date: 2026-06-25
-Due Date: 2026-07-10
-Payment Details: XXXX-4471
+Vendor: Tata Consultancy Services
+Invoice Number: INV-8001
+Invoice Date: 2026-07-01
+Due Date: 2026-07-15
+Payment Details: ACCT-1111
 
 Line Items:
-- Printer paper (10 reams) - Qty 10 - Unit Price 25 - Line Total 250
-- Ink cartridges - Qty 2 - Unit Price 25 - Line Total 50
+- IT Support Services - Qty 1 - Unit Price 45000 - Line Total 45000
 
-Total Amount: 300
-Currency: USD
+Total Amount: 45000
+Currency: INR
 
-Thank you for your business.
+Please process for payment to our standard account.
