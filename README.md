@@ -115,10 +115,10 @@ Four scenario PDFs are available in `Test_files/` for demo purposes:
 
 | File | Vendor | Amount | Expected Outcome |
 |---|---|---|---|
-| `clean_invoice.pdf` | Tata Consultancy Services | ₹45,000 INR | `approved` (no flags) |
-| `payment_changed_invoice.pdf` | Tata Consultancy Services | ₹45,000 INR | 🔴 `payment_details_changed` — fraud flag |
-| `over_threshold_invoice.pdf` | Reliance Retail | $8,500 USD | 🟡 `over_threshold` — needs review |
-| `invalid_gstin_invoice.pdf` | Wipro Technologies | ₹12,000 INR | 🟡 `gstin_invalid` — compliance fail |
+| `clean_invoice.pdf` | Infosys Limited | ₹45,000 INR | `approved` (no flags) |
+| `payment_changed_invoice.pdf` | Infosys Limited | ₹45,000 INR | 🔴 `payment_details_changed` — fraud flag |
+| `over_threshold_invoice.pdf` | Adani Enterprises | $8,500 USD | 🟡 `over_threshold` — needs review |
+| `invalid_gstin_invoice.pdf` | HCL Technologies | ₹12,000 INR | 🟡 `gstin_invalid` — compliance fail |
 
 ### Demo Flow
 

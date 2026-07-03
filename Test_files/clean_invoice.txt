@@ -1,6 +1,6 @@
 INVOICE
 
-Vendor: Tata Consultancy Services
+Vendor: Infosys Limited
 Invoice Number: INV-8001
 Invoice Date: 2026-07-01
 Due Date: 2026-07-15

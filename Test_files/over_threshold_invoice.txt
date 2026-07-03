@@ -1,6 +1,6 @@
 INVOICE
 
-Vendor: Reliance Retail
+Vendor: Adani Enterprises
 Invoice Number: INV-8003
 Invoice Date: 2026-07-02
 Due Date: 2026-07-16
